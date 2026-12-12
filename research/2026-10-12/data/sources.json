@@ -487,5 +487,41 @@
     "printed_page": "geen gedrukt paginanummer",
     "reviewed": "2026-10-21",
     "note": "Een distributielijst is geen personeelslijst. De vermelding van een commandant of eenheid bewijst geen ontvangst, aanwezigheid of dienst van Daniël persoonlijk. Bestandsidentificatie 0270; de eerder genoemde viewerpositie 266 is hiervan onderscheiden."
+  },
+  {
+    "id": "S40",
+    "title": "Jack McMahon over Seram, Geser en Tual — vergelijkingsroute",
+    "kind": "personal_testimony",
+    "url": "https://australiansatwarfilmarchive.unsw.edu.au/archive/htmlTranscript/1618",
+    "scan_page": "transcript, passages over Geser, Toeal/Tual en Dobo",
+    "public_summary": "In dit terugblikkende interview beschrijft de Australische militair Jack McMahon hoe zijn gezelschap bij Geser aanwijzingen kreeg om Tual (Toeal) te bereiken. Hij vertelt ook over het vervolg naar Dobo. Dit is zijn relaas, niet een bevestiging van Daniëls exacte vaarroute of een aankomst in Australië.",
+    "reviewed": "2026-12-10"
+  },
+  {
+    "id": "S41",
+    "title": "The Loss of Ambon — Australische militaire geschiedschrijving",
+    "kind": "retrospective_military_account",
+    "url": "https://www.awm.gov.au/collection/C1417218",
+    "scan_page": "hoofdstuk 19, pp. 438–441",
+    "public_summary": "De Australische officiële oorlogsgeschiedenis beschrijft verschillende vluchtgroepen en noemt de overtocht per prauw naar Ceram en de route van Chapmans groep via Geser en Tual. Die passages geven vergelijkingsmateriaal. Ze identificeren Daniël niet en leggen zijn precieze haltes niet vast.",
+    "reviewed": "2026-12-10"
+  },
+  {
+    "id": "S42",
+    "title": "VN-Veiligheidsraad, resolutie 27 (1947) — internationale context",
+    "kind": "institutional_context",
+    "url": "https://digitallibrary.un.org/record/111980",
+    "scan_page": "S/RES/27 (1947), 1 augustus 1947",
+    "public_summary": "De Veiligheidsraad riep Nederland en de Republiek Indonesië op de vijandelijkheden te staken en het conflict vreedzaam te regelen. Dit plaatst de periode in internationaal verband, maar zegt niets over Daniëls persoonlijke inzet.",
+    "reviewed": "2026-12-10"
+  },
+  {
+    "id": "S43",
+    "title": "Soetan Sjahrir aan de VN-Veiligheidsraad — Indonesisch perspectief",
+    "kind": "primary_scan",
+    "url": "https://digitallibrary.un.org/record/468559?ln=en",
+    "scan_page": "S/487, 12 augustus 1947, p. 1",
+    "public_summary": "De vertegenwoordiger van de Republiek Indonesië schreef de Veiligheidsraad over de deelname van Indonesië aan het debat over het conflict. Dit is een contemporaine Indonesische diplomatieke bron, geen bron over Daniëls dienst of plaatsingen.",
+    "reviewed": "2026-12-10"
   }
 ]

@@ -72,3 +72,14 @@ assert all('note' not in source and source['kind']!='catalogue_only' for source 
 assert all('boundary' not in detail for detail in public['source_details'].values())
 assert len(public['source_details'])==7
 print(f'PASS: public reading copy: {len(public["events"])} events, {len(public_sources)} sources; working questions excluded; original dates, titles and locations retained.')
+
+# Compare other escape groups without silently promoting context to a personal event.
+new_context = {'S40', 'S41', 'S42', 'S43'}
+public_by_id = {s['id']: s for s in public['sources']}
+assert new_context <= public_sources
+assert all(public_by_id[i].get('public_summary') and public_by_id[i]['url'].startswith('https://') for i in new_context)
+assert all(not (set(e['source_ids']) & new_context) for e in public['events'])
+assert {'S40', 'S41'} <= set(public['presentation']['contexts']['occupation']['ids'])
+assert {'S42', 'S43'} <= set(public['presentation']['contexts']['independence']['ids'])
+assert not (new_context & public['source_images'].keys())
+print('PASS: new sources appear as context only; no personal route evidence or unlicensed scans added.')
