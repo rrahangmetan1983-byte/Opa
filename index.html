@@ -1,25 +1,163 @@
 <!doctype html>
 <html lang="nl">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="De militaire loopbaan van Daniël Rahangmetang: diensttijd, eenheden, standplaatsen en overplaatsingen, onderbouwd met persoonlijke registraties en archiefstukken.">
-  <meta name="theme-color" content="#285241">
-  <title>De militaire loopbaan van Daniël Rahangmetang</title>
-  <link rel="stylesheet" href="vendor/leaflet.css">
-  <link rel="stylesheet" href="vendor/MarkerCluster.css">
-  <link rel="stylesheet" href="vendor/MarkerCluster.Default.css">
-  <link rel="stylesheet" href="styles.css?v=kaart-20261021">
-</head>
-<body>
-<div id="military-site">
-  <a class="skip-link" href="#main">Direct naar de inhoud</a>
-  <header class="brandbar"><a class="brand-link" href="#kaart"><span class="wordmark">Daniël Rahangmetang</span><span class="brandnote">De militaire loopbaan van Daniël Rahangmetang</span></a><div class="familyseal">KNIL · tijdelijke KL-dienst<br>Legernummer 171301443</div><div id="headerAwards" class="header-awards" role="group" aria-label="Onderscheidingen en persoonlijke certificaten"></div></header>
-  <nav class="topnav" aria-label="Hoofdnavigatie"><a href="#kaart" data-page="kaart">Kaart &amp; routes</a><a href="#tijdlijn" data-page="tijdlijn">Tijdlijn</a><a href="#loopbaan" data-page="loopbaan">Loopbaan</a><a href="#bronnen" data-page="bronnen">Bronnen</a><a href="#context" data-page="context">Historische context</a></nav>
-  <main class="page" id="main" tabindex="-1"><h1>De militaire loopbaan van Daniël Rahangmetang</h1><p>Persoonlijke dienstregistraties, eenheden, standplaatsen en militaire bronnen.</p><noscript><p>Schakel JavaScript in om de tijdlijn, kaart en bronbeelden te bekijken. Het <a href="research/archiefbronnen-1947.html">bronnenoverzicht</a> en de <a href="research/archiefbronnen-1947.html">archiefscans uit 1947</a> zijn ook rechtstreeks beschikbaar.</p></noscript></main>
-  <footer class="footer"><span>Militaire loopbaan Daniël Rahangmetang · onderbouwd met bronnen</span><span><a href="#bronnen">Bronnen en archiefbeelden</a> · <a href="research/2026-10-12/RECHTEN.md">Beeldverantwoording</a></span></footer>
-</div>
-<dialog id="sourceModal" aria-labelledby="modalTitle"><div class="viewer-bar"><h2 id="modalTitle">Bronafbeelding</h2><div class="viewer-controls"><button type="button" id="zoomOut" aria-label="Uitzoomen">−</button><button type="button" id="zoomFit">Passend</button><button type="button" id="zoomNative">100%</button><button type="button" id="zoomIn" aria-label="Inzoomen">+</button><button type="button" id="modalClose">Sluiten</button></div></div><div id="awardExplanation" class="award-explanation" hidden></div><div id="imageScroll" class="fit"><img id="bigImg" alt="Geselecteerde bronafbeelding" draggable="false"></div></dialog>
-<script src="vendor/leaflet.js"></script><script src="vendor/leaflet.markercluster.js"></script><script src="data/research.js?v=bronnen-20261210"></script><script src="app.js?v=bronnen-20261210"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="De militaire loopbaan van Daniël Rahangmetang: diensttijd, eenheden, standplaatsen en overplaatsingen, onderbouwd met persoonlijke registraties en archiefstukken."
+    />
+    <meta name="theme-color" content="#0c2131" />
+    <title>De militaire loopbaan van Daniël Rahangmetang</title>
+    <link rel="stylesheet" href="vendor/leaflet.css" />
+    <link rel="stylesheet" href="vendor/MarkerCluster.css" />
+    <link rel="stylesheet" href="vendor/MarkerCluster.Default.css" />
+    <link rel="stylesheet" href="styles.css?v=atlas-6" />
+    <link rel="icon" href="assets/insignia/speld.png?v=3" />
+  </head>
+  <body>
+    <div id="military-site">
+      <a class="skip-link" href="#main">Direct naar de inhoud</a>
+      <header class="mast">
+        <div class="wrap">
+          <a
+            class="brand"
+            href="#kaart"
+            aria-label="Militair archief van Daniël Rahangmetang"
+          >
+            <archive-badge model="speld" aria-hidden="true"
+              ><img src="assets/insignia/speld.png?v=3" alt="" /></archive-badge
+            >Militair archief
+          </a>
+          <button id="menu" aria-controls="sections" aria-expanded="false">
+            Menu
+            <svg
+              width="20"
+              height="16"
+              stroke="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M1 2h18M1 8h18M1 14h18" />
+            </svg>
+          </button>
+          <nav id="sections" class="topnav" aria-label="Hoofdnavigatie">
+            <a href="#kaart" data-page="kaart">Kaart &amp; routes</a
+            ><a href="#tijdlijn" data-page="tijdlijn">Tijdlijn</a
+            ><a href="#loopbaan" data-page="loopbaan">Loopbaan</a
+            ><a href="#bronnen" data-page="bronnen">Bronnen</a
+            ><a href="#context" data-page="context">Historische context</a>
+          </nav>
+        </div>
+      </header>
+      <div class="hero">
+        <div class="wrap">
+          <div class="identity">
+            <p class="eyebrow">Militaire loopbaan</p>
+            <div class="name">Daniël Rahangmetang</div>
+            <p class="service">
+              KNIL &amp; tijdelijke KL-dienst <span>Legernummer 171301443</span>
+            </p>
+            <div
+              id="headerAwards"
+              role="group"
+              aria-label="Onderscheidingen en persoonlijke certificaten"
+            ></div>
+          </div>
+          <div id="atlas" hidden>
+            <canvas
+              tabindex="0"
+              role="group"
+              aria-label="Wereldbol. Draai met de pijltjestoetsen of sleep. Druk op Home voor het beginbeeld."
+            ></canvas>
+            <a href="#kaart/E034">Amsterdam</a><a href="#kaart/E032">Jakarta</a
+            ><a href="#kaart/E004">Ambon</a>
+            <div class="globe-tools">
+              <select aria-label="Kaartlaag wereldbol">
+                <option>Wegenkaart</option>
+                <option>Satelliet</option>
+                <option>Topografisch</option>
+                <option>Archief</option>
+              </select>
+              <button id="closer" aria-label="Inzoomen op wereldbol">+</button>
+              <button id="farther" aria-label="Uitzoomen op wereldbol">
+                −
+              </button>
+            </div>
+            <span class="globe-credit"></span
+            ><span class="globe-status" role="status"></span>
+            <button
+              id="resetGlobe"
+              aria-label="Terug naar Indonesië"
+              title="Terug naar Indonesië"
+            >
+              ↺
+            </button>
+          </div>
+        </div>
+      </div>
+      <main class="page" id="main" tabindex="-1">
+        <h1>De militaire loopbaan van Daniël Rahangmetang</h1>
+        <p>
+          Persoonlijke dienstregistraties, eenheden, standplaatsen en militaire
+          bronnen.
+        </p>
+        <noscript
+          ><p>
+            Schakel JavaScript in om de tijdlijn, kaart en bronbeelden te
+            bekijken. Het
+            <a href="research/archiefbronnen-1947.html">bronnenoverzicht</a> en
+            de
+            <a href="research/archiefbronnen-1947.html"
+              >archiefscans uit 1947</a
+            >
+            zijn ook rechtstreeks beschikbaar.
+          </p></noscript
+        >
+      </main>
+      <footer class="footer">
+        <span
+          >Militaire loopbaan Daniël Rahangmetang · onderbouwd met bronnen</span
+        ><span
+          ><a href="research/archiefbronnen-1947.html">Archiefscans uit 1947</a>
+          ·
+          <a href="research/2026-10-12/RECHTEN.md">Beeldverantwoording</a></span
+        >
+      </footer>
+    </div>
+    <dialog id="sourceModal" aria-labelledby="modalTitle">
+      <div class="viewer-bar">
+        <h2 id="modalTitle">Bronafbeelding</h2>
+        <div class="viewer-controls">
+          <button type="button" id="zoomOut" aria-label="Uitzoomen">−</button
+          ><button type="button" id="zoomFit">Passend</button
+          ><button type="button" id="zoomNative">100%</button
+          ><button type="button" id="zoomIn" aria-label="Inzoomen">+</button
+          ><button type="button" id="modalClose">Sluiten</button>
+        </div>
+      </div>
+      <div id="awardExplanation" class="award-explanation" hidden></div>
+      <div id="imageScroll" class="fit">
+        <img id="bigImg" alt="Geselecteerde bronafbeelding" draggable="false" />
+      </div>
+    </dialog>
+    <dialog id="badgeDialog" aria-labelledby="badgeTitle">
+      <form method="dialog">
+        <h2 id="badgeTitle"></h2>
+        <button class="secondary">Sluiten</button>
+      </form>
+      <div class="badge-stage"></div>
+      <p class="small muted">
+        Gestileerde reconstructie op basis van het certificaat en een
+        museumvoorbeeld.
+      </p>
+    </dialog>
+    <script src="vendor/leaflet.js"></script>
+    <script src="vendor/leaflet.markercluster.js"></script>
+    <script src="data/research.js?v=bronnen-20261210"></script>
+    <script src="app.js?v=atlas-6"></script>
+    <script type="module" src="globe.js?v=5"></script>
+    <script type="module" src="timeline.js?v=4"></script>
+    <script type="module" src="documents.js"></script>
+    <script type="module" src="insignia.js?v=3"></script>
+  </body>
 </html>
