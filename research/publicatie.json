@@ -53,7 +53,7 @@
       "years": "1941–1945",
       "title": "Indiensttreding en oorlog",
       "places": "Ambon · Ceram · Tual · Weduar",
-      "source": "Eigen verklaring · S06; historische context · S09–S18",
+      "source": "Eigen verklaring · S06; historische context · S09–S18; Australische vergelijkingsbronnen · S40, S41",
       "source_ids": [
         "S02",
         "S03",
@@ -66,7 +66,9 @@
         "S15",
         "S16",
         "S17",
-        "S18"
+        "S18",
+        "S40",
+        "S41"
       ],
       "body": "In augustus 1941 begon Daniëls militaire dienst op Ambon. In zijn eigen verklaring vertelt hij over gevangenschap bij Halong, een vlucht per prauw via Ceram naar Tual en zijn overbrenging naar Weduar."
     },
@@ -74,7 +76,7 @@
       "years": "1946–1950",
       "title": "Plaatsingen en eenheden",
       "places": "Makassar · Pare-Pare · Oost-Java",
-      "source": "Dienststaat en eenheidsrapport · S02, S03, S36",
+      "source": "Dienststaat en eenheidsrapport · S02, S03, S36; internationale en Indonesische context · S42, S43",
       "source_ids": [
         "S02",
         "S03",
@@ -88,7 +90,9 @@
         "S36",
         "S37",
         "S38",
-        "S39"
+        "S39",
+        "S42",
+        "S43"
       ],
       "body": "Vanaf juli 1946 volgen indelingen op Ambon, Makassar, Pare-Pare en Oost-Java. In oktober 1948 werd Daniël bij 2-Inf. IV te Malang geplaatst. De dienstbladen laten ook reorganisaties en wijzigingen van zijn militaire indeling zien."
     },
@@ -124,7 +128,7 @@
   ],
   "contexts": {
     "occupation": {
-      "text": "Ambon werd eind januari 1942 door Japan aangevallen. Militaire rapporten beschrijven de verdediging en capitulatie. Op 30 juli 1942 bezette Japan Tual. Daniëls eigen verklaring vertelt over zijn vlucht en gevangenschap in deze oorlogsjaren.",
+      "text": "Ambon werd eind januari 1942 door Japan aangevallen. Militaire rapporten beschrijven de verdediging en capitulatie. Op 30 juli 1942 bezette Japan Tual. Daniëls eigen verklaring vertelt over zijn vlucht en gevangenschap in deze oorlogsjaren. Australische bronnen noemen ook andere vluchtgroepen die via Ceram reisden. Ze geven vergelijkingsmateriaal, maar bevestigen Daniëls precieze vaarroute niet.",
       "ids": [
         "S09",
         "S11",
@@ -133,14 +137,18 @@
         "S15",
         "S16",
         "S17",
-        "S18"
+        "S18",
+        "S40",
+        "S41"
       ]
     },
     "independence": {
-      "text": "Daniëls dienst op Sulawesi en Oost-Java viel in de Indonesische onafhankelijkheidsoorlog. Nederland trachtte het koloniale gezag te herstellen; Indonesië verdedigde zijn onafhankelijkheid. Het onderzoek van NIOD, KITLV en NIMH beschrijft het structurele extreme Nederlandse geweld en de gevolgen voor burgers.",
+      "text": "Daniëls dienst op Sulawesi en Oost-Java viel in de Indonesische onafhankelijkheidsoorlog. Nederland trachtte het koloniale gezag te herstellen; Indonesië verdedigde zijn onafhankelijkheid. Het onderzoek van NIOD, KITLV en NIMH beschrijft het structurele extreme Nederlandse geweld en de gevolgen voor burgers. In augustus 1947 riep de VN-Veiligheidsraad beide partijen op te stoppen met vechten. Een brief van de Indonesische vertegenwoordiger Soetan Sjahrir laat zien hoe de Republiek over haar deelname aan het VN-debat communiceerde.",
       "ids": [
         "S24",
-        "S26"
+        "S26",
+        "S42",
+        "S43"
       ]
     },
     "voyage": {
