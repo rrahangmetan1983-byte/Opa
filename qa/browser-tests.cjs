@@ -24,15 +24,44 @@ async function main(){
  await page.screenshot({path:path.join(output,'map-first-desktop.png'),fullPage:true});
  for(const width of [1440,390,360]){
   await page.setViewportSize({width,height:900});
+  const globe=page.locator('#atlas canvas');
+  await globe.waitFor({state:'visible'});
+  await page.waitForFunction(()=>{const c=document.querySelector('#atlas canvas');return c.width===Math.floor(c.clientWidth*Math.min(devicePixelRatio,2))});
+  check(await page.locator('#atlas a:visible').count()===2,'Indonesian globe destinations '+width);
+  const city=page.locator('#atlas a[href="#kaart/E004"]').first();
+  const start=await city.evaluate(a=>a.offsetLeft);
+  await globe.press('ArrowLeft');
+  await page.waitForFunction(x=>document.querySelector('#atlas a[href="#kaart/E004"]').offsetLeft!==x,start);
+  await page.locator('#resetGlobe').click();
+  await page.waitForFunction(x=>document.querySelector('#atlas a[href="#kaart/E004"]').offsetLeft===x,start);
+  check(await page.locator('#atlas').getAttribute('data-center')==='-2.0000,118','Indonesia centered after reset');
+  check(await city.isVisible(),'Keyboard and globe reset '+width);
+  if(width<761){
+    check(await page.locator('.name').evaluate(el=>parseFloat(getComputedStyle(el).fontSize)<=34),'Compact mobile name');
+    await page.locator('#menu').click();
+    check(await page.locator('.topnav').isVisible(),'Mobile navigation opens');
+    await page.keyboard.press('Escape');
+    check(!await page.locator('.topnav').isVisible(),'Mobile navigation closes');
+  }
+  await page.setViewportSize({width,height:900});
   for(const id of ['S07','S08']){
    const button=page.locator(`[data-award="${id}"]`);check(await button.isVisible(),'Award visible '+id+' '+width);
    await button.locator('img').evaluate(i=>i.decode());await button.click();await page.locator('#bigImg').evaluate(i=>i.decode());
    check(await page.locator('#bigImg').getAttribute('src')===await page.evaluate(id=>KNIL_RESEARCH.source_images[id],id),'Correct certificate '+id);
    check(await page.locator('#awardExplanation').innerText().then(t=>!t.includes('bewijst')&&!t.includes('Museumcollectie')),'Requested shortened award text '+id);
+   await page.locator('#awardExplanation [data-enlarge]').click();
+   await page.locator('#badgeDialog img').evaluate(i=>i.decode());
+   check(await page.locator('#badgeDialog archive-badge').getAttribute('model')===(id==='S07'?'speld':'ereteken'),'Detailed badge '+id);
+   await page.locator('#badgeDialog button').click();
    await page.locator('#modalClose').click();check(await button.evaluate(b=>document.activeElement===b),'Award focus restored '+id);
   }
  }
  await page.setViewportSize({width:1440,height:1000});
+ await page.locator('#atlas a[href="#kaart/E004"]').first().click();
+ await page.waitForFunction(()=>KNIL_APP.state.map.event==='E004');
+ check(await page.locator('#mapPlace').inputValue()==='ambon','Globe opens Ambon');
+ await page.locator('[data-map-period="0"]').click();
+ check(await page.locator('#placeDetail [data-chapter-timeline]').isVisible(),'Timeline alternative without coordinates');
  await page.locator('[data-map-period="1"]').click();
  const escape=await page.evaluate(()=>{const line=KNIL_APP.routeGroup.getLayers().find(l=>l.options.researchRoute==='ambon-ceram-tual');return line?{points:line.getLatLngs(),dash:line.options.dashArray,text:line.getTooltip().getContent()}:null;});
  check(escape?.points.length===3&&!!escape.dash&&escape.text.includes('volgens zijn verklaring'),'Testimony route preserves Ceram as a schematic waypoint');
@@ -52,6 +81,23 @@ async function main(){
  await page.locator('#mapSearch').fill('zzzzzz');check(await page.evaluate(()=>KNIL_APP.markerGroup.getLayers().length===0&&KNIL_APP.routeGroup.getLayers().length===0),'Empty map search clears map');await page.locator('#mapSearch').fill('');
  await page.locator('[data-fit-map]').click();
  await go('#tijdlijn');await page.locator('[data-reset-timeline]').click();check(await page.locator('[data-event]').count()===35,'All public timeline events');
+ const slider=page.locator('time-track input');
+ await slider.press('Home');
+ check(await page.locator('#timeGlobe canvas').isVisible(),'Globe in timeline');
+ check(await page.locator('#timeGlobe a:visible').count()===0,'No invented marker for Ohoirenan');
+ const rail=await page.locator('.rail').boundingBox();
+ await page.mouse.move(rail.x+rail.width/2,rail.y+rail.height/2);
+ await page.mouse.down();
+ await page.mouse.move(rail.x+rail.width/2-288,rail.y+rail.height/2,{steps:10});
+ await page.mouse.up();
+ await page.locator('#timeGlobe a[href="#kaart/E004"]:visible').waitFor();
+ check(await slider.inputValue()==='3','Drag to Ambon');
+ await slider.press('End');
+ await page.locator('#timeGlobe a[href="#kaart/E037"]:visible').waitFor();
+ check(await page.locator('#moment').innerText().then(s=>s.includes('Zwolle')),'Globe follows last event');
+ await page.locator('.scrub button').first().click();
+ await page.locator('#timeGlobe a[href="#kaart/E034"]:visible').waitFor();
+ check(await slider.inputValue()==='33','Step back to Amsterdam');
  for(const e of data.events){
   await page.locator(`[data-event="${e.id}"]`).click();check(await page.locator('[data-detail-event]').getAttribute('data-detail-event')===e.id,'Timeline selection '+e.id);
   check(await page.locator('#eventDetail').innerText().then(t=>t.includes(e.notes)),'Public reading text '+e.id);
@@ -59,6 +105,12 @@ async function main(){
  }
  await page.locator('#timelineKind').selectOption('context');check(await page.locator('[data-event]').count()===3,'Context separated from personal events');await page.locator('#timelineKind').selectOption('personal');check(await page.locator('[data-event]').count()===32,'Personal timeline filter');await page.locator('[data-reset-timeline]').click();
  await page.locator('#timelineSearch').fill('zzzzzz');check(await page.locator('[data-event]').count()===0,'Timeline empty state');await page.locator('[data-reset-timeline]').click();
+ await go('#bronnen/S36');
+ await page.locator('source-deck .folio[aria-pressed=true]').waitFor();
+ await page.locator('source-deck [aria-label="Volgende bron"]').click();
+ check(await page.locator('#sourceSelect').inputValue()==='S37','3D collection moves with reader');
+ await page.locator('source-deck [aria-label="Vorige bron"]').click();
+ check(await page.locator('#sourceSelect').inputValue()==='S36','3D collection returns');
  for(const source of data.sources){
   await go('#bronnen/'+source.id);check(await page.locator('#sourceSelect').inputValue()===source.id,'Source navigation '+source.id);
   check(!await page.locator('#sourceReader').innerText().then(t=>t.includes('Bronbeschrijving en bewijsgrens')),'No working source assessment '+source.id);
@@ -71,13 +123,22 @@ async function main(){
  }
  await page.locator('#sourceCategory').selectOption('archive');check(await page.locator('#sourceSelect option').count()===7,'Seven archive scans remain');await page.locator('#sourceSearch').fill('zzzzzz');check(await page.locator('#sourceReader').innerText().then(t=>t.includes('Geen bronnen')),'Source empty state');
  await go('#loopbaan');check(await page.locator('.chaptertile').count()===5,'Five readable chapters');
+ await page.locator('[data-preview="2"]').click();
+ check(await page.locator('#chapterExtract h2').innerText()==='Plaatsingen en eenheden','Chapter preview follows index');
+ await page.locator('#chapterExtract a').click();
+ await page.locator('.read-copy').waitFor();
+ check(await page.locator('.read-copy h1').innerText()==='Plaatsingen en eenheden','Chapter opens from preview');
  for(let i=0;i<5;i++){await go('#loopbaan/'+i);check(await page.locator('main h1').count()===1,'Chapter heading '+i);check(await page.locator('.evidence-box').count()===0,'No chapter research assessment '+i);await page.locator('[data-chapter-map]').click();check(await page.evaluate(()=>KNIL_APP.state.map.chapter)===String(i),'Chapter opens corresponding map period '+i);}
  await go('#context');check(await page.locator('.history-item').count()===3,'Historical context retained');
+ await page.locator('[data-period="2"]').click();
+ check(await page.locator('.history-item:visible').getAttribute('id')==='context-voyage','Historical period changes');
  await go('#onderzoek');check(await page.locator('#map').count()===1,'Old research URL returns to map');
  for(const [width,height] of [[1440,1000],[1024,900],[390,844],[360,740],[844,390]]){
   await page.setViewportSize({width,height});
   for(const view of ['kaart','tijdlijn','loopbaan','bronnen/S36','context']){
-   await go('#'+view);check(await page.locator('main h1').count()===1,'One heading '+view+' '+width);check(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'No overflow '+view+' '+width);
+   await go('#'+view);
+   if(width<761)check(await page.locator('main h1').evaluate(el=>parseFloat(getComputedStyle(el).fontSize)<=28),'Compact heading '+view);
+   check(await page.locator('main h1').count()===1,'One heading '+view+' '+width);check(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'No overflow '+view+' '+width);
    check(!await page.locator('#military-site').innerText().then(t=>/hypothes|bewijsniveau|bronverschillen|wat staat nog open|onderzoeksvraag/i.test(t)),'Public view has no research backlog '+view+' '+width);
   }
   await go('#kaart/E020');await page.locator('[data-point-tab="bron"]').click();await page.locator('.point-scan img').evaluate(i=>i.decode());
