@@ -17,7 +17,7 @@
   function coords(e){const c=loc(e)?.coordinates;return c?[c[1],c[0]]:null;}
   const link=(page,id,label,cls='textbutton')=>`<a class="${cls}" href="#${page}${id!==undefined&&id!==null?'/'+encodeURIComponent(id):''}">${esc(label)}</a>`;
   const chapterOptions=(selected,all='Alle levensfasen')=>`<option value="all" ${selected==='all'?'selected':''}>${all}</option>`+chapters.map((c,i)=>`<option value="${i}" ${String(i)===selected?'selected':''}>${esc(c.years+' · '+c.title)}</option>`).join('');
-  const sourceCategory=s=>Number(s.id.slice(1))<=8?'personal':Number(s.id.slice(1))>=33?'archive':'history';
+  const sourceCategory=s=>Number(s.id.slice(1))<=8?'personal':Object.hasOwn(data.source_details,s.id)?'archive':'history';
   function sourceLinks(ids){return `<div class="source-reference-list">${[...new Set(ids)].map(id=>{const s=sources.get(id);return s?link('bronnen',id,`${id} · ${s.title}`):'';}).join('')}</div>`;}
   function relatedSource(e){return e.source_ids.find(id=>data.source_details[id])||e.source_ids.find(id=>data.source_images[id])||e.source_ids[0];}
   function move(page,id){const hash='#'+page+(id!==undefined&&id!==null?'/'+encodeURIComponent(id):'');if(location.hash===hash)route();else location.hash=hash;}
