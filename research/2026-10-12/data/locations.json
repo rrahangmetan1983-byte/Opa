@@ -126,5 +126,15 @@
     ],
     "coordinate_precision": "harbor_approximate",
     "coordinate_source": "Bestaande projectkaart, globaal havengebied. De bestemming in scheepscontext, niet in persoonlijk dienstblad."
+  },
+  {
+    "id": "rambipuji",
+    "label": "Rambipoedji (Rambipuji) · compagnie",
+    "coordinates": [
+      113.60792,
+      -8.20757
+    ],
+    "coordinate_precision": "town",
+    "coordinate_source": "https://mapcarta.com/15606010"
   }
 ]

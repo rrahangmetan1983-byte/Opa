@@ -2,26 +2,26 @@
   "event_texts": {
     "E001": "Daniël werd in 1917 geboren in Ohoirenan op Kei-Besar.",
     "E002": "Zijn militaire persoonsgegevens vermelden zes jaar Maleise school en Ohoirenan als laatste woonplaats.",
-    "E003": "Daniël trouwde op 20 september 1940 in Ohoirenan met Orpa Oebra.",
-    "E004": "Op 24 augustus 1941 werd Daniël ingelijfd bij het IIe Depot Bataljon Infanterie op Ambon.",
+    "E003": "Het stamboekuittreksel noemt 20 september 1940. Voor de huwelijksbelofte en de kerkelijke inzegening volgen we de Surat Nikah uit 1941.",
+    "E004": "Het dienstblad noemt 24 augustus 1941 als begindatum op Ambon. Daniël noemt zelf 25 september en de 2e Depotcompagnie in Batoe Merah. Keyzer bevestigt de standplaats van die compagnie. Palm beschrijft de opleiding onder kapitein Hesterman. Daniëls eigen groep is onbekend.",
     "C001": "Japanse troepen landden op 31 januari 1942 op Ambon. Dit is de militaire achtergrond van deze periode.",
     "E005": "In zijn eigen verklaring vertelt Daniël dat hij bij Halong op Ambon gevangen werd genomen.",
-    "E006": "Volgens zijn verklaring werden Indonesische militairen begin februari vrijgelaten.",
+    "E006": "Daniël beschrijft zijn vrijlating. Zijn dienstblad registreert op 2 februari 1942 dat hij niet in Japanse krijgsgevangenschap was. Dat sluit een eerdere korte gevangenschap in Halong niet uit.",
     "E007": "Daniël beschrijft een vlucht per prauw vanaf Ambon, via Ceram, met Australië als beoogde bestemming.",
-    "E008": "Ceram vormde volgens zijn verklaring een tussenpunt tijdens de vlucht per prauw.",
+    "E008": "Ceram vormde volgens zijn verklaring een tussenpunt tijdens de vlucht per prauw. De precieze vaarroute en zijn reisgenoten zijn onbekend.",
     "E009": "De groep bereikte Tual. Daniël vertelt dat hij daar achterbleef toen de anderen verder reisden.",
     "E010": "In zijn verklaring beschrijft Daniël hoe hij zich in Tual meldde en werd opgesloten.",
     "C002": "Japan bezette Tual op 30 juli 1942. Deze gebeurtenis geeft het historische kader bij zijn relaas over Tual.",
-    "E011": "Daniël vertelt dat hij vanuit Tual naar een kamp van de Kimpitai in Weduar werd overgebracht.",
-    "E012": "Volgens zijn verklaring eindigde zijn gevangenschap in Weduar na de Japanse capitulatie.",
+    "E011": "Daniël vertelt dat hij vanuit Tual naar een kamp van de Kimpitai in Weduar werd overgebracht. De datering volgt zijn verklaring. Andere bronnen over detentie op Kei bevestigen zijn persoonlijke tijdlijn niet.",
+    "E012": "Volgens zijn verklaring eindigde zijn gevangenschap in Weduar na de Japanse capitulatie. Het familieverhaal over een redding door Australiërs is niet onafhankelijk bevestigd.",
     "E014": "Op 10 juli 1946 meldde Daniël zich bij het L.O.C. op Ambon en werd daar ingedeeld.",
-    "E015": "Een reorganisatie bracht hem op 24 september 1946 onder bij het XXIe Bataljon Infanterie op Ambon.",
+    "E015": "Een reorganisatie bracht hem op 24 september 1946 onder bij het XXIe Bataljon Infanterie op Ambon. De foto van de poort met INF XXI dateert uit 1948 en bewijst niet waar hij in 1946 verbleef.",
     "E016": "Op zijn dienstblad volgt de overgang naar het XVIIe Bataljon te Makassar.",
     "E017": "Daarna werd Daniël ingedeeld bij het XVe Bataljon te Pare-Pare.",
     "E018": "Bij Infanterie XV ging Daniël een vrijwillige verbintenis voor drie jaar aan.",
-    "E019": "Zijn dienststaat vermeldt de reorganisatie naar 7-Inf. XV.",
-    "E020": "Op 21 november 1947 vermeldt zijn dienstblad de overgang naar de territoriale troepen van Oost-Java.",
-    "E021": "Op 1 december 1947 werd Daniël ingedeeld bij Inf. XXIII M.C.",
+    "E019": "In Pare-Pare werd de ondersteuningscompagnie van Infanterie XV de 7e Tirailleurcompagnie. De datum in de korpsgeschiedenis komt overeen met de vermelding 7-Inf. XV in Daniëls stamboek.",
+    "E020": "Het dienstblad vermeldt de overgang naar de territoriale troepen van Oost-Java. Het compagniesverslag noemt dezelfde datum, 21 november. Het vertrek uit Pare-Pare volgde een dag later.",
+    "E021": "Op 1 december 1947 werd Daniël ingedeeld bij Inf. XXIII M.C. Administratief bleef hij bij het troepencommando Oost-Java. Zijn precieze compagnie is niet vastgesteld.",
     "E022": "In oktober 1948 werd Daniël bij 2-Inf. IV te Malang geplaatst.",
     "B001": "Infanterie IV werd in het najaar van 1948 opnieuw gevormd in Malang. Deze eenheidsgeschiedenis sluit aan bij de plaatsing op zijn dienstblad.",
     "E023": "Daniël werd bevorderd tot soldaat eerste klasse.",
@@ -32,9 +32,14 @@
     "E028": "In augustus 1950 volgde de overgang naar 5-Inf. XXIII te Malang.",
     "E029": "In september 1950 volgde de overgang naar 2-Inf. XXIII te Malang.",
     "E030": "Vervolgens werd Daniël ingedeeld bij het DGK te Soerabaia.",
-    "E032": "Zijn persoonlijke dienstblad vermeldt het vertrek naar Nederland per Somersetshire op 9 april 1951.",
+    "E032": "Zijn dienstblad vermeldt 9 april 1951 voor de reis met de Somersetshire. De bronnen verschillen over het eerste vertrek en de vertrekhaven. De kaart toont een schematische verbinding.",
     "E034": "Op 15 mei 1951 vermeldt zijn dienstblad de aankomst in Nederland en de beëindiging van zijn tijdelijke KL-dienst.",
-    "E037": "Een latere eigen verklaring van Daniël vermeldt een woonadres in Zwolle."
+    "E037": "Een latere eigen verklaring van Daniël vermeldt een woonadres in Zwolle.",
+    "E039": "Daniël en Orpa legden in Ohoirenan hun huwelijksbelofte af.",
+    "E040": "De volgende dag werd het huwelijk van Daniël en Orpa ingezegend in de gemeente Ohoirenan op Kei Besar.",
+    "B002": "Een legerbericht vermeldt het vertrek van 7-Inf. XV naar Soerabaja. Het bericht noemt Daniël niet bij naam.",
+    "B003": "De compagnie bereikte Soerabaja. Volgens het verslag moesten de gezinnen daar voorlopig achterblijven. Of dit ook voor Daniëls gezin gold, is onbekend.",
+    "B004": "De compagnie werd ondergebracht in de rijstpellerij van Siang Hoo in Rambipoedji, nu Rambipuji. De kaart toont de plaats. Daniëls aanwezigheid en deelname aan operaties zijn niet vastgesteld."
   },
   "chapters": [
     {
@@ -45,9 +50,10 @@
       "source_ids": [
         "S01",
         "S04",
-        "S07"
+        "S07",
+        "S48"
       ],
-      "body": "Daniël werd in 1917 geboren in Ohoirenan op Kei-Besar. Zijn militaire persoonsgegevens vermelden zes jaar Maleise school en Ohoirenan als laatste woonplaats. Daniël trouwde op 20 september 1940 in Ohoirenan met Orpa Oebra."
+      "body": "Daniël groeide op in Ohoirenan op Kei Besar. Het stamboekuittreksel noemt 20 september 1940. Voor de huwelijksbelofte en de kerkelijke inzegening volgen we de Surat Nikah uit 1941."
     },
     {
       "years": "1941–1945",
@@ -68,9 +74,15 @@
         "S17",
         "S18",
         "S40",
-        "S41"
+        "S41",
+        "S45",
+        "S46",
+        "S47",
+        "S48",
+        "S49",
+        "S50"
       ],
-      "body": "In augustus 1941 begon Daniëls militaire dienst op Ambon. In zijn eigen verklaring vertelt hij over gevangenschap bij Halong, een vlucht per prauw via Ceram naar Tual en zijn overbrenging naar Weduar."
+      "body": "Op Ambon begon Daniëls opleiding bij de 2e Depotcompagnie in Batoe Merah. In september 1941 legden Daniël en Orpa hun huwelijksbelofte af. Daniël beschrijft hoe hij in 1942 na zijn vrijlating via Ceram naar Tual vluchtte en later in Weduar werd vastgehouden."
     },
     {
       "years": "1946–1950",
@@ -92,9 +104,10 @@
         "S38",
         "S39",
         "S42",
-        "S43"
+        "S43",
+        "S44"
       ],
-      "body": "Vanaf juli 1946 volgen indelingen op Ambon, Makassar, Pare-Pare en Oost-Java. In oktober 1948 werd Daniël bij 2-Inf. IV te Malang geplaatst. De dienstbladen laten ook reorganisaties en wijzigingen van zijn militaire indeling zien."
+      "body": "Na Ambon volgden Makassar en Pare-Pare. In Pare-Pare werd de ondersteuningscompagnie van Infanterie XV de 7e Tirailleurcompagnie. De datum in de korpsgeschiedenis komt overeen met de vermelding 7-Inf. XV in Daniëls stamboek. In november 1947 trok de compagnie via Soerabaja naar Rambipoedji. De route van de eenheid is beter gedocumenteerd dan die van Daniël zelf. In oktober 1948 werd hij in Malang ingedeeld bij 2-Inf. IV."
     },
     {
       "years": "1950–1951",
@@ -108,9 +121,10 @@
         "S21",
         "S22",
         "S31",
-        "S32"
+        "S32",
+        "S51"
       ],
-      "body": "Na het KNIL volgde tijdelijke dienst bij de Koninklijke Landmacht. Zijn dienstblad noemt de overtocht per Somersetshire naar Nederland: vertrek op 9 april en aankomst op 15 mei 1951."
+      "body": "Na het KNIL diende Daniël tijdelijk bij de Koninklijke Landmacht. Zijn dienstblad vermeldt 9 april 1951 voor de reis met de Somersetshire. De bronnen verschillen over het eerste vertrek en de vertrekhaven. De kaart toont een schematische verbinding. Op 15 mei 1951 kwam het gezin aan in Amsterdam. Die dag eindigde zijn militaire dienst."
     },
     {
       "years": "Vanaf 1951",
@@ -128,7 +142,7 @@
   ],
   "contexts": {
     "occupation": {
-      "text": "Ambon werd eind januari 1942 door Japan aangevallen. Militaire rapporten beschrijven de verdediging en capitulatie. Op 30 juli 1942 bezette Japan Tual. Daniëls eigen verklaring vertelt over zijn vlucht en gevangenschap in deze oorlogsjaren. Australische bronnen noemen ook andere vluchtgroepen die via Ceram reisden. Ze geven vergelijkingsmateriaal, maar bevestigen Daniëls precieze vaarroute niet.",
+      "text": "Ambon werd eind januari 1942 door Japan aangevallen. Militaire rapporten beschrijven de verdediging en capitulatie. Op 30 juli 1942 bezette Japan Tual. Daniëls eigen verklaring vertelt over zijn vlucht en gevangenschap in deze oorlogsjaren. Australische bronnen noemen ook andere vluchtgroepen die via Ceram reisden. Ze geven vergelijkingsmateriaal, maar bevestigen Daniëls precieze vaarroute niet. Een verslag over evacués via Dobo noemt prauwvervoer. Getuigenissen uit 1947 beschrijven de Japanse militaire politie in Toeal. Deze bronnen gaan over andere mensen.",
       "ids": [
         "S09",
         "S11",
@@ -139,7 +153,12 @@
         "S17",
         "S18",
         "S40",
-        "S41"
+        "S41",
+        "S45",
+        "S46",
+        "S47",
+        "S49",
+        "S50"
       ]
     },
     "independence": {
@@ -148,11 +167,12 @@
         "S24",
         "S26",
         "S42",
-        "S43"
+        "S43",
+        "S44"
       ]
     },
     "voyage": {
-      "text": "Na het KNIL volgde tijdelijke dienst bij de Koninklijke Landmacht. Zijn dienstblad noemt de overtocht per Somersetshire naar Nederland: vertrek op 9 april en aankomst op 15 mei 1951.",
+      "text": "Na het KNIL diende Daniël tijdelijk bij de Koninklijke Landmacht. Zijn dienstblad vermeldt 9 april 1951 voor de reis met de Somersetshire. De bronnen verschillen over het eerste vertrek en de vertrekhaven. De kaart toont een schematische verbinding. Op 15 mei 1951 kwam het gezin aan in Amsterdam. Die dag eindigde zijn militaire dienst.",
       "ids": [
         "S05",
         "S19",
@@ -160,24 +180,27 @@
         "S21",
         "S22",
         "S31",
-        "S32"
+        "S32",
+        "S51"
       ]
     },
     "personal": {
-      "text": "Daniël werd in 1917 geboren in Ohoirenan op Kei-Besar. Zijn militaire persoonsgegevens vermelden zes jaar Maleise school en Ohoirenan als laatste woonplaats. Daniël trouwde op 20 september 1940 in Ohoirenan met Orpa Oebra.",
+      "text": "Het stamboekuittreksel noemt 20 september 1940. Voor de huwelijksbelofte en de kerkelijke inzegening volgen we de Surat Nikah uit 1941.",
       "ids": [
         "S01",
         "S04",
-        "S19"
+        "S19",
+        "S48"
       ]
     },
     "military": {
-      "text": "De naoorlogse dienstbladen vermelden achtereenvolgens militaire plaatsingen, reorganisaties en veranderingen van eenheid op Ambon, Sulawesi en Oost-Java.",
+      "text": "De naoorlogse dienstbladen vermelden achtereenvolgens militaire plaatsingen, reorganisaties en veranderingen van eenheid op Ambon, Sulawesi en Oost-Java. In Pare-Pare werd de ondersteuningscompagnie van Infanterie XV de 7e Tirailleurcompagnie. De datum in de korpsgeschiedenis komt overeen met de vermelding 7-Inf. XV in Daniëls stamboek.",
       "ids": [
         "S02",
         "S03",
         "S05",
-        "S26"
+        "S26",
+        "S44"
       ]
     },
     "netherlands": {

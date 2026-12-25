@@ -15,7 +15,7 @@ async function main(){
  check(await page.locator('.topnav a').first().getAttribute('href')==='#kaart','Map is first navigation item');
  check(await page.locator('.topnav a').count()===5,'Five simple navigation items');
  const data=await page.evaluate(()=>({events:KNIL_RESEARCH.events,sources:KNIL_RESEARCH.sources}));
- check(data.events.length===35,'Six unresolved events excluded from public timeline');
+ check(data.events.length===40,'Six unresolved events excluded from public timeline');
  check(data.events.every(e=>e.evidence_level!=='D'),'No hypotheses presented as life events');
  check(await page.evaluate(()=>!KNIL_RESEARCH.hypotheses&&!KNIL_RESEARCH.conflicts&&!KNIL_RESEARCH.presentation.conflictsByEvent),'No research backlog in public bundle');
  check(data.sources.every(s=>s.kind!=='catalogue_only'&&!s.note),'Working source notes and catalogue leads excluded');
@@ -70,17 +70,21 @@ async function main(){
  await page.locator('[data-map-period="3"]').click();
  check(await page.evaluate(()=>KNIL_APP.routeGroup.getLayers().some(l=>l.options.researchRoute==='somersetshire'&&l.getLatLngs().length===2)),'Voyage connects recorded endpoints');
  check(!await page.evaluate(()=>KNIL_APP.routeGroup.getLayers().some(l=>l.options.researchRoute==='suez')),'No hypothetical Suez itinerary');
+ await go('#kaart/B004');
+ check(await page.locator('#placeDetail').innerText().then(s=>s.includes('Rambipoedji')&&s.includes('Eenheidscontext')),'Unit only at Rambipuji');
+ check(await page.evaluate(()=>KNIL_APP.routeGroup.getLayers().some(l=>l.options.researchRoute==='inf-xv'&&l.getLatLngs().length===3)),'Company route');
+ await go('#loopbaan/1');check(await page.locator('.command-chart li').count()===3,'Palm groups');
  await go('#kaart/E020');check(await page.locator('#placeDetail h2').innerText().then(t=>t.includes('Oost-Java')),'Deep link selects the event on the map');
  await page.locator('[data-point-tab="bron"]').click();check(await page.locator('.point-scan img').getAttribute('src').then(s=>s.endsWith('0250-uitsnede.png')),'Relevant crop appears in point panel');
  await page.locator('.point-scan').click();await page.locator('#bigImg').evaluate(i=>i.decode());check(await page.locator('#sourceModal').evaluate(d=>d.open),'Point panel image opens');await page.keyboard.press('Escape');
  await page.locator('[data-point-tab="context"]').click();check(await page.locator('.point-copy').innerText().then(t=>t.includes('onafhankelijkheidsoorlog')),'Historical context in point panel');
  await page.locator('[data-point-tab="verhaal"]').click();
- await page.locator('[aria-label="Volgende gebeurtenis"]').click();check(await page.evaluate(()=>KNIL_APP.state.map.event)==='E022','Next point advances the chronology');await page.locator('[aria-label="Vorige gebeurtenis"]').click();check(await page.evaluate(()=>KNIL_APP.state.map.event)==='E020','Previous point restores selection');
+ await page.locator('[aria-label="Volgende gebeurtenis"]').click();check(await page.evaluate(()=>KNIL_APP.state.map.event)==='B002','Next point advances the chronology');await page.locator('[aria-label="Vorige gebeurtenis"]').click();check(await page.evaluate(()=>KNIL_APP.state.map.event)==='E020','Previous point restores selection');
  await page.locator('#mapPlace').selectOption('malang');check(await page.evaluate(()=>KNIL_APP.state.map.place)==='malang','Place selector syncs map');
  await page.locator('.other-events summary').click();check(await page.locator('.other-events button').count()>1,'Same-place events kept together');await page.locator('.other-events button').last().click();check(await page.locator('#placeDetail h2').innerText().then(t=>t.length>5),'Same-place event selection');
  await page.locator('#mapSearch').fill('zzzzzz');check(await page.evaluate(()=>KNIL_APP.markerGroup.getLayers().length===0&&KNIL_APP.routeGroup.getLayers().length===0),'Empty map search clears map');await page.locator('#mapSearch').fill('');
  await page.locator('[data-fit-map]').click();
- await go('#tijdlijn');await page.locator('[data-reset-timeline]').click();check(await page.locator('[data-event]').count()===35,'All public timeline events');
+ await go('#tijdlijn');await page.locator('[data-reset-timeline]').click();check(await page.locator('[data-event]').count()===40,'All public timeline events');
  const slider=page.locator('time-track input');
  await slider.press('Home');
  check(await page.locator('#timeGlobe canvas').isVisible(),'Globe in timeline');
@@ -97,13 +101,13 @@ async function main(){
  check(await page.locator('#moment').innerText().then(s=>s.includes('Zwolle')),'Globe follows last event');
  await page.locator('.scrub button').first().click();
  await page.locator('#timeGlobe a[href="#kaart/E034"]:visible').waitFor();
- check(await slider.inputValue()==='33','Step back to Amsterdam');
+ check(await slider.inputValue()===String(data.events.findIndex(e=>e.id==='E034')),'Step back to Amsterdam');
  for(const e of data.events){
   await page.locator(`[data-event="${e.id}"]`).click();check(await page.locator('[data-detail-event]').getAttribute('data-detail-event')===e.id,'Timeline selection '+e.id);
   check(await page.locator('#eventDetail').innerText().then(t=>t.includes(e.notes)),'Public reading text '+e.id);
   check(await page.locator('#eventDetail .proof-note').count()===0,'No proof assessment '+e.id);
  }
- await page.locator('#timelineKind').selectOption('context');check(await page.locator('[data-event]').count()===3,'Context separated from personal events');await page.locator('#timelineKind').selectOption('personal');check(await page.locator('[data-event]').count()===32,'Personal timeline filter');await page.locator('[data-reset-timeline]').click();
+ await page.locator('#timelineKind').selectOption('context');check(await page.locator('[data-event]').count()===6,'Context separated from personal events');await page.locator('#timelineKind').selectOption('personal');check(await page.locator('[data-event]').count()===34,'Personal timeline filter');await page.locator('[data-reset-timeline]').click();
  await page.locator('#timelineSearch').fill('zzzzzz');check(await page.locator('[data-event]').count()===0,'Timeline empty state');await page.locator('[data-reset-timeline]').click();
  await go('#bronnen/S36');
  await page.locator('source-deck .folio[aria-pressed=true]').waitFor();

@@ -39,17 +39,18 @@
     "person_id": "daniel-rahangmetang-171301443",
     "date": "1940-09-20",
     "date_precision": "day",
-    "title": "Huwelijk met Orpa Oebra",
+    "title": "Huwelijksdatum volgens het stamboekuittreksel",
     "location_id": "ohoirenan",
     "unit": null,
-    "event_type": "personal_event",
+    "event_type": "record_discrepancy",
     "evidence_level": "A",
-    "status": "bevestigd",
+    "status": "afwijkende registratie",
     "source_ids": [
-      "S04"
+      "S04",
+      "S48"
     ],
     "original_excerpt": "Gehuwd te Ohoirenan de 20 september 1940",
-    "notes": "S01 alleen 1940. Ons Land vult 1 januari 1940 in; niet als exact huwelijk gebruikt."
+    "notes": "Het stamboekuittreksel noemt 20 september 1940. Voor de huwelijksbelofte en de kerkelijke inzegening volgen we de Surat Nikah uit 1941."
   },
   {
     "id": "E004",
@@ -64,10 +65,48 @@
     "status": "bevestigd",
     "source_ids": [
       "S02",
-      "S03"
+      "S03",
+      "S45",
+      "S46",
+      "S47",
+      "S06"
     ],
     "original_excerpt": "Te Ambon ingelijfd in de stand van militie-soldaat TKL.",
-    "notes": "Persoonlijke verklaring S06 noemt 25 september 1941: conflict K02."
+    "notes": "Het dienstblad noemt 24 augustus 1941 als begindatum op Ambon. Daniël noemt zelf 25 september en de 2e Depotcompagnie in Batoe Merah. Keyzer bevestigt de standplaats van die compagnie. Palm beschrijft de opleiding onder kapitein Hesterman. Daniëls eigen groep is onbekend."
+  },
+  {
+    "id": "E039",
+    "person_id": "daniel-rahangmetang-171301443",
+    "date": "1941-09-20",
+    "date_precision": "day",
+    "title": "Huwelijksbelofte in Ohoirenan",
+    "location_id": "ohoirenan",
+    "unit": null,
+    "event_type": "personal_event",
+    "evidence_level": "A",
+    "status": "bevestigd",
+    "source_ids": [
+      "S48"
+    ],
+    "original_excerpt": null,
+    "notes": "Daniël en Orpa legden in Ohoirenan hun huwelijksbelofte af."
+  },
+  {
+    "id": "E040",
+    "person_id": "daniel-rahangmetang-171301443",
+    "date": "1941-09-21",
+    "date_precision": "day",
+    "title": "Kerkelijke inzegening",
+    "location_id": "ohoirenan",
+    "unit": null,
+    "event_type": "personal_event",
+    "evidence_level": "A",
+    "status": "bevestigd",
+    "source_ids": [
+      "S48"
+    ],
+    "original_excerpt": null,
+    "notes": "De volgende dag werd het huwelijk van Daniël en Orpa ingezegend in de gemeente Ohoirenan op Kei Besar."
   },
   {
     "id": "C001",
@@ -123,7 +162,7 @@
       "S02"
     ],
     "original_excerpt": null,
-    "notes": "S02 noemt capitulatie en niet in Japanse krijgsgevangenschap. Dat kan administratieve toestand op die datum zijn; niet bewijs dat latere gevangenschap niet bestond."
+    "notes": "Daniël beschrijft zijn vrijlating. Zijn dienstblad registreert op 2 februari 1942 dat hij niet in Japanse krijgsgevangenschap was. Dat sluit een eerdere korte gevangenschap in Halong niet uit."
   },
   {
     "id": "E007",
@@ -168,7 +207,7 @@
       "S06"
     ],
     "original_excerpt": null,
-    "notes": "Geen landingsplaats of dag. Amahai en Geser niet automatisch persoonlijke route."
+    "notes": "Ceram vormde volgens zijn verklaring een tussenpunt tijdens de vlucht per prauw. De precieze vaarroute en zijn reisgenoten zijn onbekend."
   },
   {
     "id": "E009",
@@ -241,7 +280,7 @@
       "S06"
     ],
     "original_excerpt": "Overgebracht van Tual naar Kimpitai-kamp te Weduar",
-    "notes": "Geen gevangenentransportlijst of onafhankelijk kampdocument met zijn naam gezien."
+    "notes": "Daniël vertelt dat hij vanuit Tual naar een kamp van de Kimpitai in Weduar werd overgebracht. De datering volgt zijn verklaring. Andere bronnen over detentie op Kei bevestigen zijn persoonlijke tijdlijn niet."
   },
   {
     "id": "E012",
@@ -258,7 +297,7 @@
       "S06"
     ],
     "original_excerpt": "Uit de krijgsgevangenschap te Weduar.",
-    "notes": ""
+    "notes": "Volgens zijn verklaring eindigde zijn gevangenschap in Weduar na de Japanse capitulatie. Het familieverhaal over een redding door Australiërs is niet onafhankelijk bevestigd."
   },
   {
     "id": "E013",
@@ -316,7 +355,7 @@
       "S03"
     ],
     "original_excerpt": "Bij reorganisatie overgegaan bij het XXIe Bat.Inf. te AMBON.",
-    "notes": "S02: 24 september, XXI. S03: 14 september, XX. Beide lezingen bewaard, voorkeur S02; geen geografische verplaatsing bewezen."
+    "notes": "Een reorganisatie bracht hem op 24 september 1946 onder bij het XXIe Bataljon Infanterie op Ambon. De foto van de poort met INF XXI dateert uit 1948 en bewijst niet waar hij in 1946 verbleef."
   },
   {
     "id": "E016",
@@ -376,24 +415,25 @@
     "person_id": "daniel-rahangmetang-171301443",
     "date": "1947-10-13",
     "date_precision": "day",
-    "title": "Reorganisatie naar 7-Inf. XV",
+    "title": "Pare-Pare · de 7e Tirailleurcompagnie",
     "location_id": "parepare",
     "unit": "7-Inf. XV",
     "event_type": "reorganization",
     "evidence_level": "A",
     "status": "bevestigd",
     "source_ids": [
-      "S03"
+      "S03",
+      "S44"
     ],
     "original_excerpt": "Bij reorganisatie overgegaan bij 7-Inf. XV te Pare-Pare.",
-    "notes": "Interpretatie als 7e compagnie aannemelijk, maar exacte organisatie alleen met formatieorders te bevestigen."
+    "notes": "In Pare-Pare werd de ondersteuningscompagnie van Infanterie XV de 7e Tirailleurcompagnie. De datum in de korpsgeschiedenis komt overeen met de vermelding 7-Inf. XV in Daniëls stamboek."
   },
   {
     "id": "E020",
     "person_id": "daniel-rahangmetang-171301443",
     "date": "1947-11-21",
     "date_precision": "day",
-    "title": "Overgang naar territoriale troepen Oost-Java",
+    "title": "Administratieve overgang naar Oost-Java",
     "location_id": "surabaya",
     "unit": "Terr. tvs. Tpn. Co. Oost-Java",
     "event_type": "transfer",
@@ -403,10 +443,63 @@
       "S02",
       "S03",
       "S36",
-      "S37"
+      "S37",
+      "S44"
     ],
     "original_excerpt": "Overgegaan bij Terr.tvs-Tpn. Co.Oost-Java te Soerabaia t.n.i.",
-    "notes": "t.n.i. vermoedelijk ter nadere indeling; geen Indonesische TNI-aansluiting. Datum21, niet1 november."
+    "notes": "Het dienstblad vermeldt de overgang naar de territoriale troepen van Oost-Java. Het compagniesverslag noemt dezelfde datum, 21 november. Het vertrek uit Pare-Pare volgde een dag later."
+  },
+  {
+    "id": "B002",
+    "person_id": null,
+    "date": "1947-11-22",
+    "date_precision": "day",
+    "title": "Vertrek van de compagnie uit Pare-Pare",
+    "location_id": "parepare",
+    "unit": "7e Tirailleurcompagnie Infanterie XV",
+    "event_type": "unit_context",
+    "evidence_level": "B",
+    "status": "bevestigd",
+    "source_ids": [
+      "S36",
+      "S44"
+    ],
+    "original_excerpt": null,
+    "notes": "Een legerbericht vermeldt het vertrek van 7-Inf. XV naar Soerabaja. Het bericht noemt Daniël niet bij naam."
+  },
+  {
+    "id": "B003",
+    "person_id": null,
+    "date": "1947-11-24",
+    "date_precision": "day",
+    "title": "De compagnie komt aan in Soerabaja",
+    "location_id": "surabaya",
+    "unit": "7e Tirailleurcompagnie Infanterie XV",
+    "event_type": "unit_context",
+    "evidence_level": "B",
+    "status": "bevestigd",
+    "source_ids": [
+      "S44"
+    ],
+    "original_excerpt": null,
+    "notes": "De compagnie bereikte Soerabaja. Volgens het verslag moesten de gezinnen daar voorlopig achterblijven. Of dit ook voor Daniëls gezin gold, is onbekend."
+  },
+  {
+    "id": "B004",
+    "person_id": null,
+    "date": "1947-11-25",
+    "date_precision": "day",
+    "title": "De compagnie in Rambipoedji",
+    "location_id": "rambipuji",
+    "unit": "7e Tirailleurcompagnie Infanterie XV",
+    "event_type": "unit_context",
+    "evidence_level": "B",
+    "status": "bevestigd",
+    "source_ids": [
+      "S44"
+    ],
+    "original_excerpt": null,
+    "notes": "De compagnie werd ondergebracht in de rijstpellerij van Siang Hoo in Rambipoedji, nu Rambipuji. De kaart toont de plaats. Daniëls aanwezigheid en deelname aan operaties zijn niet vastgesteld."
   },
   {
     "id": "E021",
@@ -425,7 +518,7 @@
       "S39"
     ],
     "original_excerpt": "Overgegaan bij Inf. XXIII M.C. (blijft in adm. bij Tpn.Co.O.Java)",
-    "notes": "M.C. waarschijnlijk mitrailleurcompagnie, niet IIe compagnie. Nieuwe geografische standplaats niet genoemd."
+    "notes": "Op 1 december 1947 werd Daniël ingedeeld bij Inf. XXIII M.C. Administratief bleef hij bij het troepencommando Oost-Java. Zijn precieze compagnie is niet vastgesteld."
   },
   {
     "id": "E022",
@@ -650,7 +743,7 @@
       "S22"
     ],
     "original_excerpt": "Naar Nederland vertrokken per ms. \"Somersetshire\".",
-    "notes": "Persoonlijk dienstblad9 april; NA noemtJakarta9 april; Amsterdam Museum Tanjung Priok10 april. Inschepingsdag en werkelijk uitvaren niet gelijkgesteld.",
+    "notes": "Zijn dienstblad vermeldt 9 april 1951 voor de reis met de Somersetshire. De bronnen verschillen over het eerste vertrek en de vertrekhaven. De kaart toont een schematische verbinding.",
     "map_location_id": "jakarta-harbor",
     "location_inferred": true,
     "location_evidence_level": "C"

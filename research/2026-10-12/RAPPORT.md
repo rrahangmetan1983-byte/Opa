@@ -1,5 +1,16 @@
 # Daniël Rahangmetang — gecontroleerde reconstructie
 
+## Aanvulling van 25 december 2026
+
+De onderstaande oorspronkelijke reconstructie blijft als historische versie leesbaar. Deze aanvulling vervangt de eerdere onzekerheid over 7-Inf. XV en de interpretatie van de huwelijksdatum.
+
+- De Surat Nikah vermeldt de huwelijksbelofte op 20 september en de inzegening op 21 september 1941. Het stamboekuittreksel noemt 20 september 1940. De oorzaak van het verschil is onbekend.
+- Keyzer (2.10.62 / 456, 0047) noemt de 2e Depotcompagnie in Batoe Merah. Palm (508-565, 0005) toont drie opleidingen onder Hesterman en Palm. Geen individuele groep is bewezen.
+- [NIMH 509-1068, scan 0082](https://www.archieven.nl/mi/2231/?mivast=2231&mizig=210&miadt=2231&miaet=918&micode=509-1068&minr=6453140&miview=inv2&mialg=6453140) bevestigt de reorganisatie op 13 oktober 1947 en de overgang op 21 november. Het vertrek van 22 november staat in NA 2.13.132 / 1164, scan 0250. De aankomsten op 24 en 25 november gelden voor de compagnie. Het verslag bewijst geen individuele deelname aan acties.
+- De vindplaatsen en afbakening van de aanvullende bronnen staan onder S44–S51 in het [bronnenregister](data/sources.json).
+
+## Oorspronkelijk onderzoek
+
 Onderzoeksdatum: **12 oktober 2026**. Canoniek legernummer: **171301443**.
 
 De volledige reeks kan worden gereconstrueerd voor de geregistreerde plaatsingen, maar niet voor iedere dagelijkse beweging, militaire operatie of woonperiode. De sterkste nieuwe controles zijn de originele identiteitsscan en aansluitende staat van dienst, **NA 2.10.50/789/0218–0219**, en de daadwerkelijk gelezen aankomstindex met gezinsrelaties. Het militaire uittreksel bevat enkele mutaties die in de kortere originele staat ontbreken. Zulke aanvullingen zijn niet automatisch tegenstrijdig.
