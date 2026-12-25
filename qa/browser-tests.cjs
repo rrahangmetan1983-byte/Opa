@@ -13,7 +13,8 @@ async function main(){
  if(base.startsWith('http')){await page.waitForFunction(()=>Array.from(document.querySelectorAll('.leaflet-tile')).some(i=>i.complete&&i.naturalWidth>0),null,{timeout:30000});check(true,'Online basemap tiles load');}
  check(await page.locator('h1').innerText()==='Volg zijn route','Map is the landing page');
  check(await page.locator('.topnav a').first().getAttribute('href')==='#kaart','Map is first navigation item');
- check(await page.locator('.topnav a').count()===5,'Five simple navigation items');
+ check(await page.locator('.topnav a').count()===6,'Five archive navigation items and a family film link');
+ check(await page.locator('.topnav a').last().getAttribute('href')==='film.html','Film page navigation link');
  const data=await page.evaluate(()=>({events:KNIL_RESEARCH.events,sources:KNIL_RESEARCH.sources}));
  check(data.events.length===40,'Six unresolved events excluded from public timeline');
  check(data.events.every(e=>e.evidence_level!=='D'),'No hypotheses presented as life events');
@@ -149,6 +150,18 @@ async function main(){
   await page.screenshot({path:path.join(output,`map-first-${width}.png`),fullPage:true});
   if(width<761){check(await page.locator('#map').evaluate(el=>el.getBoundingClientRect().height>=300),'Useful mobile map height');await page.locator('.point-scan').click();await page.locator('#bigImg').evaluate(i=>i.decode());check(await page.locator('#sourceModal').evaluate(d=>d.getBoundingClientRect().width<=innerWidth),'Mobile viewer fits');await page.locator('#modalClose').click();}
  }
+ const filmPage=await browser.newPage();
+ for(const [width,height] of [[1440,900],[390,844],[360,740]]){
+  await filmPage.setViewportSize({width,height});
+  await filmPage.goto(new URL('film.html',base).href);
+  check(await filmPage.locator('h1').innerText()==='De familiefilm','Film page heading '+width);
+  check(await filmPage.locator('a.primary').isVisible(),'Film play link visible '+width);
+  check(await filmPage.locator('a.primary').getAttribute('href').then(h=>h.startsWith('https://drive.google.com/file/d/')&&h.includes('/view')),'Restricted Drive destination '+width);
+  check(await filmPage.locator('video,iframe').count()===0,'No video or iframe served publicly '+width);
+  check(await filmPage.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Film page no horizontal overflow '+width);
+  await filmPage.screenshot({path:path.join(output,`familiefilm-${width}.png`),fullPage:true});
+ }
+ await filmPage.close();
  const tileState=await page.locator('.leaflet-tile').evaluateAll(imgs=>({loaded:imgs.filter(i=>i.complete&&i.naturalWidth).length,failed:imgs.filter(i=>i.complete&&!i.naturalWidth).length}));
  check(errors.length===0,'No browser exceptions '+errors.join('; '));
  fs.writeFileSync(path.join(__dirname,'test-results.json'),JSON.stringify({base,checks,errors,passed:true,tileState},null,2));
