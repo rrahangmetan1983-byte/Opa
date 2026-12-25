@@ -9,7 +9,10 @@
     "source_ids": [
       "S02",
       "S03",
-      "S13"
+      "S13",
+      "S45",
+      "S46",
+      "S47"
     ]
   },
   {
@@ -54,10 +57,11 @@
     "documented_or_inferred_period": "1946-11-23 – 1947-11-21",
     "location_id": "parepare",
     "commanders_proven_for_daniel": null,
-    "notes": "6dec vrijwillige verbintenis;13okt1947 reorganisatie7-. Exactecompagnieformatie niet gezien. Korpsdossier3363 niet digitaal.",
+    "notes": "In Pare-Pare werd de ondersteuningscompagnie van Infanterie XV de 7e Tirailleurcompagnie. De datum in de korpsgeschiedenis komt overeen met de vermelding 7-Inf. XV in Daniëls stamboek.",
     "source_ids": [
       "S03",
-      "S26"
+      "S26",
+      "S44"
     ]
   },
   {

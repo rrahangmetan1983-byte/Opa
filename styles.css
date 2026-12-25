@@ -1707,3 +1707,18 @@ archive-badge[data-ready] img {
 #badgeDialog p {
   margin: 8px 0 0;
 }
+
+/* Opleidingsschema naar Palm, NIMH 508-565 */
+.command-chart{margin:1.6rem 0;padding:clamp(12px,2vw,26px);border:1px solid #456374;border-radius:12px;background:#0b2130;color:#f5f2ea}
+.command-chart h3{margin:.5rem 0 1.2rem}
+.command-chart .leaders,.command-chart li{display:grid;gap:4px;text-align:center;padding:12px;background:#153447;border-radius:7px}
+.command-chart .leaders{max-width:400px;margin:auto}
+.command-chart strong{color:#ffd58b}
+.command-chart .leaders strong+small+strong{border-top:1px solid #547283;padding-top:10px;margin-top:6px}
+.command-chart small{font-size:.84rem;color:#c1d9e7}
+.command-chart ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:10px;padding:0;position:relative;margin:20px 0 12px}
+.command-chart ol:before{content:"";position:absolute;left:50%;height:20px;top:-20px;border-left:1px solid #dfb670}
+.command-chart li{font-size:.9rem;align-content:start;border-top:2px solid #dfb670;overflow-wrap:anywhere}
+.map-legend .company-line{border-top:3px dotted #dbb6ff;background:none}
+.place-marker.unit-marker span{border-color:#dbb6ff;border-radius:3px}
+@media(max-width:600px){.command-chart ol{grid-template-columns:1fr}.command-chart .leaders{font-size:.9rem}}
