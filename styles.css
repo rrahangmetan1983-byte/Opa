@@ -1722,3 +1722,51 @@ archive-badge[data-ready] img {
 .map-legend .company-line{border-top:3px dotted #dbb6ff;background:none}
 .place-marker.unit-marker span{border-color:#dbb6ff;border-radius:3px}
 @media(max-width:600px){.command-chart ol{grid-template-columns:1fr}.command-chart .leaders{font-size:.9rem}}
+
+/* Original archive photographs alongside explicitly labelled AI versions. */
+.toeal-gallery {
+  margin: 28px 0;
+  padding: clamp(16px, 3vw, 36px);
+  border: 1px solid var(--line);
+  border-top: 3px solid #ba925c;
+  border-radius: 6px;
+  background: var(--panel);
+}
+.toeal-gallery[hidden] { display: none; }
+.toeal-gallery h2 { margin: 4px 0 12px; }
+.toeal-gallery h3 { margin: 0 0 12px; }
+.toeal-note {
+  padding: 14px 16px;
+  border-left: 3px solid #ba925c;
+  background: #f3eee4;
+  color: #233344;
+}
+.toeal-pair {
+  margin-top: 26px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+.toeal-pictures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 16px;
+}
+.toeal-pictures figure {
+  margin: 0;
+  min-width: 0;
+}
+.toeal-pictures img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.toeal-pictures figcaption {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-top: 8px;
+}
+@media (max-width: 680px) {
+  .toeal-pictures { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+}

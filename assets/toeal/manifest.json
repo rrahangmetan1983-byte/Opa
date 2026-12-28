@@ -1,0 +1,50 @@
+[
+  {
+    "file": "toeal-1943-flow-kleur.jpg",
+    "archive_record": "https://collections.monash.edu/nodes/view/76568",
+    "pdf_page": 38,
+    "kind": "user supplied AI color reconstruction (Google Flow)",
+    "rights": "user supplied, publication on site requested; no independent rights claim",
+    "sha256": "5d855925ae42899657d69f166b29b923b89fc2ca2bab74ca8fe5848b31939a78",
+    "dimensions": [
+      2048,
+      1152
+    ]
+  },
+  {
+    "file": "toeal-1943-origineel.jpg",
+    "archive_record": "https://collections.monash.edu/nodes/view/76568",
+    "pdf_page": 38,
+    "kind": "original archive photo",
+    "rights": "Monash collection record: no copyright",
+    "sha256": "35cc5ecd82d380ffac6b6cdc1f78d744c6fe25ce0a321692c2e387c75a506a0d",
+    "dimensions": [
+      2000,
+      1182
+    ]
+  },
+  {
+    "file": "toeal-langgoer-faan-1942-flow-kleur.jpg",
+    "archive_record": "https://collections.monash.edu/nodes/view/76568",
+    "pdf_page": 31,
+    "kind": "user supplied AI color reconstruction (Google Flow)",
+    "rights": "user supplied, publication on site requested; no independent rights claim",
+    "sha256": "aad19ad879b48d893a674528798b2414818cfebd34c024d4993eeba1a16ee4be",
+    "dimensions": [
+      2048,
+      1152
+    ]
+  },
+  {
+    "file": "toeal-langgoer-faan-1942-origineel.jpg",
+    "archive_record": "https://collections.monash.edu/nodes/view/76568",
+    "pdf_page": 31,
+    "kind": "original archive photo",
+    "rights": "Monash collection record: no copyright",
+    "sha256": "443c131c02b7cf5baf36e93bba832dde2837046ba7de096a2834fa8ad406fa7a",
+    "dimensions": [
+      2000,
+      1536
+    ]
+  }
+]
